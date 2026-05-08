@@ -1,0 +1,1 @@
+import{r as e}from"./index-DJBp9CDb.js";function t(){const[t,a]=e.useState(Date.now()),[r,s]=e.useState(""),n=e.useCallback(()=>{s(""),a(Date.now())},[]);return{captchaUrl:`/backend/api/auth/get_captcha.php?t=${t}`,answer:r,setAnswer:s,refresh:n}}export{t as u};
